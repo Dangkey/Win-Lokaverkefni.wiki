@@ -6,4 +6,4 @@
 
 
 ### Elas
-24.11.17 Kynning á verkefni, byrjuðum að gera domain controller
+24.11.17 Kynning á verkefni (býða eftir vélunum í 90% tímans) byrjuðum að gera fast ip
