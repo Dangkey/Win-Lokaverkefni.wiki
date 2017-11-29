@@ -1,5 +1,6 @@
 ### Hilmar
 24.11.17 Byrjuðum á verkefninu.
+29.11.17 Setti static ip á tölvu 2, setti up domain controller, dhcp og nat og settum inn notendur.
 
 
 
