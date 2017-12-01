@@ -12,6 +12,7 @@
 29.11.17 Setti static ip á tölvu 1, installaði DHCP NAT og kláraði Domain Controller, tengdum win8 vélina, notum script 
 til að setja inn alla notendur, kláruðum NAT og DHCP Scope
 
+1.12.17 Settum upp Kvóta, heimasvæði og sameign, allar tölvur fékku chrome og komu admin réttindi fyrir kennara
 
 
 
