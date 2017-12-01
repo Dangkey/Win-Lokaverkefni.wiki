@@ -1,7 +1,7 @@
 ### Hilmar
 24.11.17 Byrjuðum á verkefninu.
 29.11.17 Setti static ip á tölvu 2, setti up domain controller, dhcp og nat og settum inn notendur.
-
+1.12.17 Settum kvóta á nemendur og kennara, bjuggum til heimasvæði og sameign, settum chrome á allar tölvur og kennarar fengu admin réttindi.
 
 
 
