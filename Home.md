@@ -14,6 +14,8 @@ til að setja inn alla notendur, kláruðum NAT og DHCP Scope
 
 1.12.17 Settum upp Kvóta, heimasvæði og sameign, allar tölvur fékku chrome og komu admin réttindi fyrir kennara
 
+6.12.17 Settum Homepages á Chrome, Blockuðum Internet Explorer, Start menu í staðinn fyrir desktop, Breytti Wallpaper hjá öllum, bættum við drif fyrir hverja deild,bættum við prentara fyrir allar deildir, grafísk miðlun fær paint opnað þegar þeir logga inn, settum bookmark í chrome fyrir alla
+
 
 
 
